@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wild-ivory: #F5E8D2;
+  --color-wild-orange: #F3922A;
+  --color-wild-black: #171512;
+  --color-wild-earth: #29251F;
+  --color-wild-sand: #B8A58B;
+}
+
+:root {
+  --navbar-height: 80px;
+
+  --wild-ivory: #F5E8D2;
+  --wild-orange: #F3922A;
+  --wild-black: #171512;
+  --wild-earth: #29251F;
+  --wild-sand: #B8A58B;
+  --wild-olive: #6B7650;
+}
+body {
+  background-color: #171512;
+  color: #F5E8D2;
+}
+

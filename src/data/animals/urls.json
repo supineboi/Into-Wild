@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Horse",
+        "url": "/animals/textures/horse.png"
+    },
+    {
+        "name": "Lion",
+        "url": "/animals/textures/lion.png"
+    },
+    {
+        "name": "Elephant",
+        "url": "/animals/textures/elephant.png"
+    },
+    {
+        "name": "Camel",
+        "url": "/animals/textures/camel.png"
+    },
+    {
+        "name": "Panda",
+        "url": "/animals/textures/panda.png"
+    },
+    {
+        "name": "Goat",
+        "url": "/animals/textures/goat.png"
+    }
+]
