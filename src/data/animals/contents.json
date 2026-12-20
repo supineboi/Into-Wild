@@ -1,87 +1,56 @@
-
 [
   {
     "name": "Horse",
     "title": "The Spirit of Freedom",
     "quote": "True freedom is found in every stride.",
     "message": "I was born to run across open fields, not spend my life behind fences. Give me space to roam and the freedom to be myself.",
-    "skills": [
-      "Fast Running",
-      "Endurance",
-      "Agility",
-      "Strong Memory",
-      "Social Bonding"
-    ],
-    "backgroundImage": "https://plus.unsplash.com/premium_photo-1661886008804-9e5b219fc587?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    "skills": ["Fast Running", "Endurance", "Agility", "Strong Memory", "Social Bonding"],
+    "backgroundImage": "/animals/backgrounds/desktop/horse.jpg",
+    "mobileImage": "/animals/backgrounds/mobile/horse.jpg"
   },
   {
     "name": "Lion",
     "title": "The King of Beasts",
     "quote": "True strength doesn't need to roar.",
     "message": "I belong in the wild, where I can roam freely with my pride. Don't hunt me for my skin or take away the home I've always known.",
-    "skills": [
-      "Powerful Hunting",
-      "Leadership",
-      "Teamwork",
-      "Territorial Defense",
-      "Stealth"
-    ],
-    "backgroundImage": "https://images.unsplash.com/photo-1601625463687-25541fb72f62?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    "skills": ["Powerful Hunting", "Leadership", "Teamwork", "Territorial Defense", "Stealth"],
+    "backgroundImage": "/animals/backgrounds/desktop/lion.jpg",
+    "mobileImage": "/animals/backgrounds/mobile/lion.jpg"
   },
   {
     "name": "Elephant",
     "title": "The Gentle Giant",
     "quote": "A giant body can hold the gentlest soul.",
     "message": "My family means everything to me, and I never forget those I've lost. Let me stay with my herd and live without fear.",
-    "skills": [
-      "Exceptional Memory",
-      "Emotional Intelligence",
-      "Strong Communication",
-      "Problem Solving",
-      "Swimming"
-    ],
-    "backgroundImage": "https://plus.unsplash.com/premium_photo-1661831251016-903397d3fe4f?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    "skills": ["Exceptional Memory", "Emotional Intelligence", "Strong Communication", "Problem Solving", "Swimming"],
+    "backgroundImage": "/animals/backgrounds/desktop/elephant.jpg",
+    "mobileImage": "/animals/backgrounds/mobile/elephant.jpg"
   },
   {
     "name": "Camel",
     "title": "The Ship of the Desert",
     "quote": "The toughest journeys create the strongest souls.",
     "message": "I can travel through harsh deserts, but that doesn't mean I don't get tired or thirsty. Treat me with care, even when the journey gets tough.",
-    "skills": [
-      "Desert Survival",
-      "Water Conservation",
-      "Long-Distance Travel",
-      "Heat Tolerance",
-      "Carrying Heavy Loads"
-    ],
-    "backgroundImage": "https://plus.unsplash.com/premium_photo-1724646533438-912b1b2ec822?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    "skills": ["Desert Survival", "Water Conservation", "Long-Distance Travel", "Heat Tolerance", "Carrying Heavy Loads"],
+    "backgroundImage": "/animals/backgrounds/desktop/camel.jpg",
+    "mobileImage": "/animals/backgrounds/mobile/camel.jpg"
   },
   {
     "name": "Panda",
     "title": "The Symbol of Peace",
     "quote": "Gentleness is its own kind of strength.",
     "message": "I spend most of my day eating bamboo and enjoying a quiet life. All I ask is that you leave my forests standing and let me live in peace.",
-    "skills": [
-      "Climbing",
-      "Strong Jaws",
-      "Excellent Sense of Smell",
-      "Bamboo Foraging",
-      "Swimming"
-    ],
-    "backgroundImage": "https://images.unsplash.com/photo-1776046982328-c6d341e758ed?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    "skills": ["Climbing", "Strong Jaws", "Excellent Sense of Smell", "Bamboo Foraging", "Swimming"],
+    "backgroundImage": "/animals/backgrounds/desktop/panda.jpg",
+    "mobileImage": "/animals/backgrounds/mobile/panda.jpg"
   },
   {
     "name": "Goat",
     "title": "The Fearless Mountain Climber",
     "quote": "No mountain is too high for a determined heart.",
     "message": "Steep rocks and narrow mountain paths are where I feel at home. Give me room to climb and explore instead of keeping me tied up all day.",
-    "skills": [
-      "Rock Climbing",
-      "Exceptional Balance",
-      "Agility",
-      "Jumping",
-      "Adaptability"
-    ],
-    "backgroundImage": "https://images.unsplash.com/photo-1588466585717-f8041aec7875?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    "skills": ["Rock Climbing", "Exceptional Balance", "Agility", "Jumping", "Adaptability"],
+    "backgroundImage": "/animals/backgrounds/desktop/goat.jpg",
+    "mobileImage": "/animals/backgrounds/mobile/goat.jpg"
   }
 ]

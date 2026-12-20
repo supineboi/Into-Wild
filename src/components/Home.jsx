@@ -2,20 +2,27 @@ import { useState } from "react";
 import Three from "./three";
 import AnimalContents from '../data/animals/contents.json'
 import DefaultContent from '../data/defaultContent.json'
+import useIsMobile from "../hooks/useIsMobile";
 
 export default function Home() {
   const [key, setKey] = useState(null);
+  const isMobile = useIsMobile("768");
 
-  let content = key ? 
-    AnimalContents.find( content => content.name === key)
-    : DefaultContent;
+  const content = key
+  ? AnimalContents.find((animal) => animal.name === key) ?? DefaultContent
+  : DefaultContent;
+
+  const backgroundImage = isMobile
+    ? content.mobileImage ?? content.backgroundImage
+    : content.backgroundImage;
+
 
   return (
     <main>
       <section
         className="relative min-h-screen w-full overflow-hidden bg-cover bg-center flex items-center"
         style={{
-          backgroundImage: `url(${content.backgroundImage})`
+          backgroundImage: `url(${backgroundImage})`
         }}
       >
         {/* Dark overlay */}
