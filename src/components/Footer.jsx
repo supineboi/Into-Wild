@@ -5,7 +5,7 @@ import { scrollTop } from "../utils/helpers";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-wild-sand/20 pt-6 bg-wild-black text-wild-ivory px-6 md:px-12 lg:px-20 pt-16 pb-8">
+    <footer className="border-t border-wild-sand/20 pt-6 bg-wild-black text-wild-ivory px-6 md:px-12 lg:px-20 pb-8">
       {/* Main footer */}
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row md:justify-between md:items-center  pb-16">
