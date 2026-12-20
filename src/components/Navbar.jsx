@@ -2,10 +2,12 @@ import { useState } from "react";
 import { Link, NavLink } from "react-router";
 import { GiHamburgerMenu } from "react-icons/gi";
 import { IoMdCloseCircle } from "react-icons/io";
+import { scrollTop } from "../utils/helpers";
 
 export default function Navbar() {
   const [isMenu, setIsMenu] = useState(false);
   const onClickHandler = (val) => {
+    scrollTop();
     setIsMenu(val);
   }
   return (
